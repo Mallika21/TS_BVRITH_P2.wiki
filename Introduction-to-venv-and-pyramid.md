@@ -6,5 +6,5 @@ I am Presently working on single file web application.
 
 
 Hii Mallika 
-I have installed virtual environment and even installed pyramid and working on 
-pyramid 
+
+I have installed virtual environment and even installed pyramid and working on it 
