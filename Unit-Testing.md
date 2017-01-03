@@ -1,5 +1,7 @@
 ## Unit Testing
 
-done unit testing for a sample programme
+done unit testing for a sample program
+working on student module.
 
-still working on it....... 
+
+done unit testing for cubes of a number and area of triangle 
