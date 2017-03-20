@@ -1,4 +1,5 @@
 ##User Requirements##
+
  1. User Should be able to view the Comments made by faculty.
 
  2. Edit details in Profile.
@@ -11,7 +12,6 @@
  2. Creating Tables as required for storing data.
 
 ##Test Cases##
- 1. Able to view Profiles of other students.
 
  2. Should not be able to edit other profiles.
 
