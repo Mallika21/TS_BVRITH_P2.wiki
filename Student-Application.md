@@ -13,9 +13,9 @@
 
 ##Test Cases##
 
- 2. Should not be able to edit other profiles.
+ 1. Should not be able to edit other profiles.
 
- 3. Able to see all the comments posted by faculty.
+ 2. Able to see all the comments posted by faculty.
 
 
 
